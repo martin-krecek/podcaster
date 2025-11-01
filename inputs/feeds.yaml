@@ -1,0 +1,15 @@
+feeds:
+  - name: Snowflake Blog
+    url: https://www.snowflake.com/feed/
+  - name: Databricks Blog
+    url: https://www.databricks.com/feed
+  - name: Microsoft Fabric Blog
+    url: https://techcommunity.microsoft.com/gxcuf89792/rss/board?board.id=MicrosoftFabricBlog
+  - name: Azure Data Blog
+    url: https://techcommunity.microsoft.com/gxcuf89792/rss/board?board.id=AzureDataFactory
+  - name: dbt Labs Blog
+    url: https://www.getdbt.com/blog/rss.xml
+  - name: Confluent Blog
+    url: https://www.confluent.io/blog/feed/
+  - name: VentureBeat AI
+    url: https://venturebeat.com/category/ai/feed/
